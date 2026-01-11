@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Counter</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            gap: 10px;
+            flex-direction: col;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="counter">0</h1>
+    <button id="increase">+</button>
+    <button id="decrease">-</button>
+    <button id="reset">Reset</button>
+
+    <script>
+        let count = 0;
+        let counter = document.getElementById("counter");
+        let increase = document.getElementById("increase");
+        let decrease = document.getElementById("decrease");
+        let reset = document.getElementById("reset");
+
+        increase.addEventListener("click", function () {
+            count += 1;
+            counter.textContent = count;
+        });
+
+        decrease.addEventListener("click", function () {
+            count -= 1;
+            counter.textContent = count;
+        });
+
+        reset.addEventListener("click", function () {
+            count = 0;
+            counter.textContent = count;
+        });
+    </script>
+</body>
+
+</html>
